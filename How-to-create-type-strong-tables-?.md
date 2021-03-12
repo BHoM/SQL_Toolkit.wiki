@@ -1,9 +1,9 @@
 ### About type-strong tables
 
 The SQL adapter provide the capability to associate a BHoM type with each table. This means that
- - Rows pulled from a "type-strong' table will automatically be converted to objects of that type
- - If a type is associated with a single table, the user can push objects of that type without having to specify the target table.
- - The adapter will refuse to push objects of a type that doesn't match the type of the table
+ - Rows pulled from a "type-strong' table will automatically be converted to objects of that type.
+ - If there is only one table associated with a given type, the user can push objects of that type without having to specify the target table.
+ - The adapter will refuse to push objects of a type that doesn't match the type of the table.
 
 ### How to associate a type with a table ?
 
