@@ -3,6 +3,7 @@
 - Objects can only be pushed to a single table. 
 - That table must already exists
 - Only the properties of the object that can be found in the table will be pushed. Those properties must be of one of the [supported type provided below](#supported-types)
+- CustomObjects are supported as long as the content of their CustomData matches the column of the SQL table and their properties are one of the supported types.
 
 ### Pull
 
