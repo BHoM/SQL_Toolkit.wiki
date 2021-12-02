@@ -7,7 +7,7 @@ https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-
 Admin rights are also required for installation. 
 
 ### 3. Create database
-Open SQL Server Management Tool as admin. On the left, open the top level node, then right-click on Databases. Give the DB a name. 
+Open SQL Server Management Tool as admin. On the left, open the top level node, then right-click on Databases, and create a new database. Give the DB a name. 
 
 ### 4. Set permissions
 Now, we need to give non-admin users permission to access the database. This includes your non-admin account, as failing to give your non-admin account permissions means that you can't access the DB through Grasshopper for example. 
@@ -26,7 +26,7 @@ Confirm that this has worked by checking that this user has been added to the 'U
 
 ### 5. Example connection in Grasshopper
 
-You should now be able to connect to the DB you created above. 
+You should now be able to connect to the DB you created above. Replace `DBTest` with the name of the database you created. 
 
 ![](https://user-images.githubusercontent.com/84443868/144418913-cdb759c2-4c54-478f-aa53-ad3ab3629700.png)
 
