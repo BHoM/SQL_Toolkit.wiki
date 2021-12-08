@@ -18,14 +18,14 @@ To actually interact with the database, we then need to insert an additional met
 
 BHoM components needed:
 1) BH.oM.Adapters.SQL.UpsertCommand
-2) BH.oM.CreateCustom (or your own way of creating a BHoM CustomObject)
+2) BH.oM.CreateCustom (or your own choice in creating a BHoM CustomObject)
 3) System.Type, then right-click to select the type of your primary key (usually System.int32)
 
 ![image](https://user-images.githubusercontent.com/84443868/145258278-7bf7bb7c-ef57-431a-a679-68d5f4836e46.png)
 
 Points to note:
 - The keys in the CustomObject items should map to the column names of your database table
-- Avoid column key names of `id` as this can create clashes within CustomObject creation. 
+- Avoid column names of `id` in your database as this can create clashes within CustomObject creation. 
 
 
 
